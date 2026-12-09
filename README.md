@@ -1,8 +1,4 @@
-### What Are u doing here !!
 
-### if u're curious abt me | try "Rot13" ;
-Abg n unpxre, whfg n phevbhf zvaq jub ybirf gb haqrefgnaq flfgrzf. Yrneavat frphevgl ol oernxvat vg (yrtnyyl).
-### Connect's
 - [LinkedIn](https://www.linkedin.com/feed/)
 - [Twitter](https://x.com/megi00044594903)
 - [THM](https://tryhackme.com/p/EMPTY67)
