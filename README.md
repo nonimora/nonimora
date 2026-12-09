@@ -5,7 +5,6 @@
 - [Meduim](https://medium.com/@Noneny)
 <div align="center">
 
-### SUP DADDY!!
 
 <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="500"/>
 
